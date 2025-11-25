@@ -1,0 +1,60 @@
+# Node modules (backend & frontend)
+node_modules/
+**/node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs (frontend React build)
+build/
+dist/
+out/
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache folder
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# VSCode settings
+.vscode/
+
+# Mac system files
+.DS_Store
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Temporary files
+tmp/
+temp/
+*.swp
+*.swo
+
+# Misc
+*.tgz
+*.bak
+
+# MongoDB
+dump/
